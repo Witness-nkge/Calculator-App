@@ -22,7 +22,7 @@ Ideal for beginners learning how to manipulate the DOM and handle user input usi
 
 ## 📸 Preview
 
-![Screenshot of Avengers App](screenshot.png) <!-- Optional: replace with your actual screenshot path -->
+<img src="screenshot.png" >
 
 
 ## 🛠️ Tech Stack
